@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwpalfrny8hyd"
-path="res://.godot/imported/redbird-downflap.png-932ab1b33853eadae0af5fb8ee18acb6.ctex"
+uid="uid://drlpasmw5sn2l"
+path="res://.godot/imported/index.png-4f5775b207d04db94f9c7c34ee4d97ff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Textures/redbird-downflap.png"
-dest_files=["res://.godot/imported/redbird-downflap.png-932ab1b33853eadae0af5fb8ee18acb6.ctex"]
+source_file="res://Build/WEB/index.png"
+dest_files=["res://.godot/imported/index.png-4f5775b207d04db94f9c7c34ee4d97ff.ctex"]
 
 [params]
 

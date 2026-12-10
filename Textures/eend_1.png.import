@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2x23y1mgk2g2"
-path="res://.godot/imported/redbird-midflap.png-f469ab66fa123440d70170c59573d4f3.ctex"
+uid="uid://b483ta781r0ak"
+path="res://.godot/imported/eend_1.png-5aa046db9ec3dd1977cc3a72be0fcefb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Textures/redbird-midflap.png"
-dest_files=["res://.godot/imported/redbird-midflap.png-f469ab66fa123440d70170c59573d4f3.ctex"]
+source_file="res://Textures/eend_1.png"
+dest_files=["res://.godot/imported/eend_1.png-5aa046db9ec3dd1977cc3a72be0fcefb.ctex"]
 
 [params]
 

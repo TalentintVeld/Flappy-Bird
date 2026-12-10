@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b43mluws736me"]
 
-[ext_resource type="Texture2D" uid="uid://duyyuwvscl58x" path="res://Textures/finish-line.png" id="1_4ua6g"]
+[ext_resource type="Texture2D" uid="uid://b6p8lbb57jpjl" path="res://Textures/finish-line.png" id="1_4ua6g"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ua6g"]
 size = Vector2(66, 781)

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cwk61qf41m8ko"
-path="res://.godot/imported/redbird-upflap.png-f0485951c1b7bba6b6617e1064f6a02c.ctex"
+uid="uid://dn55h5jb8ykt3"
+path="res://.godot/imported/goose_1.png-f39baedfb3013f7b660ac3bdfe219fa5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Textures/redbird-upflap.png"
-dest_files=["res://.godot/imported/redbird-upflap.png-f0485951c1b7bba6b6617e1064f6a02c.ctex"]
+source_file="res://Textures/goose_1.png"
+dest_files=["res://.godot/imported/goose_1.png-f39baedfb3013f7b660ac3bdfe219fa5.ctex"]
 
 [params]
 

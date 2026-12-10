@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dlj7j2vkfwcu4"]
+
+[ext_resource type="Script" uid="uid://83wqoh5v8kkq" path="res://Scripts/Tree.gd" id="1_itkj8"]
+[ext_resource type="Texture2D" uid="uid://bdx4aphg1im4c" path="res://Textures/tree.png" id="2_itkj8"]
+
+[node name="Tree" type="Node2D" unique_id=1894315957]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1303194830]
+script = ExtResource("1_itkj8")
+
+[node name="Tree" type="Sprite2D" parent="Area2D" unique_id=1554397212]
+texture_filter = 1
+texture = ExtResource("2_itkj8")
+offset = Vector2(0, -59.5)
+flip_h = true
+
+[node name="Label1" type="Label" parent="Area2D/Tree" unique_id=1355515566]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.0
+offset_top = -159.5
+offset_right = -15.0
+offset_bottom = -133.49988
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1579328513]
+polygon = PackedVector2Array(15, -119, 15, -118, 16, -118, 16, -117, 18, -117, 18, -116, 19, -116, 19, -114, 18, -114, 18, -113, 17, -113, 17, -109, 18, -109, 18, -107, 19, -107, 19, -104, 18, -104, 18, -102, 19, -102, 19, -100, 20, -100, 20, -99, 19, -99, 19, -98, 20, -98, 20, -97, 22, -97, 22, -92, 21, -92, 21, -91, 22, -91, 22, -84, 21, -84, 21, -83, 22, -83, 22, -71, 21, -71, 21, -70, 22, -70, 22, -68, 21, -68, 21, -67, 20, -67, 20, -65, 21, -65, 21, -63, 20, -63, 20, -62, 19, -62, 19, -57, 17, -57, 17, -52, 15, -52, 15, -49, 14, -49, 14, -46, 12, -46, 12, -43, 10, -43, 10, -40, 9, -40, 9, -38, 8, -38, 8, -35, 6, -35, 6, -24, 5, -24, 5, -4, 6, -4, 6, 0, -12, 0, -12, -19, -11, -19, -11, -35, -12, -35, -12, -38, -13, -38, -13, -39, -14, -39, -14, -41, -15, -41, -15, -43, -17, -43, -17, -46, -18, -46, -18, -50, -19, -50, -19, -54, -20, -54, -20, -55, -21, -55, -21, -57, -20, -57, -20, -59, -21, -59, -21, -60, -22, -60, -22, -77, -21, -77, -21, -87, -18, -87, -18, -93, -17, -93, -17, -94, -20, -94, -20, -95, -21, -95, -21, -96, -22, -96, -22, -97, -21, -97, -21, -99, -20, -99, -20, -101, -19, -101, -19, -102, -17, -102, -17, -103, -12, -103, -12, -102, -11, -102, -11, -101, -10, -101, -10, -98, -9, -98, -9, -95, -10, -95, -10, -94, -12, -94, -12, -87, -11, -87, -11, -86, -10, -86, -10, -70, -11, -70, -11, -62, -10, -62, -10, -58, -8, -58, -8, -56, -7, -56, -7, -52, -5, -52, -5, -63, -3, -63, -3, -70, -5, -70, -5, -77, -3, -77, -3, -78, 1, -78, 1, -77, 3, -77, 3, -70, 1, -70, 1, -63, 4, -63, 4, -56, 6, -56, 6, -58, 7, -58, 7, -62, 8, -62, 8, -67, 9, -67, 9, -75, 10, -75, 10, -87, 9, -87, 9, -94, 8, -94, 8, -100, 7, -100, 7, -107, 6, -107, 6, -111, 7, -111, 7, -116, 8, -116, 8, -117, 9, -117, 9, -118, 10, -118, 10, -119)
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

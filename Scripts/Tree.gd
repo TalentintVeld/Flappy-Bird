@@ -7,8 +7,8 @@ func _on_body_entered(body) -> void:
 			main_node.bird_hit()
 
 func set_letter(letter: String):
-	$Pipe/Label1.text = letter
-	$Pipe/Label1.show()
+	$Tree/Label1.text = letter
+	$Tree/Label1.show()
 
 func hide_letter():
-	$Pipe/Label1.hide()
+	$Tree/Label1.hide()

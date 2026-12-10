@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://d1uqtum4t7uku"]
 
-[ext_resource type="Script" uid="uid://cas4mtgidmb30" path="res://Scripts/Main.gd" id="1_kln2b"]
-[ext_resource type="PackedScene" uid="uid://dlj7j2vkfwcu4" path="res://Scenes/Pipe.tscn" id="2_pbw6q"]
+[ext_resource type="Script" uid="uid://b1648qfkmss1n" path="res://Scripts/Main.gd" id="1_kln2b"]
+[ext_resource type="PackedScene" uid="uid://dlj7j2vkfwcu4" path="res://Scenes/Tree.tscn" id="2_pbw6q"]
 [ext_resource type="PackedScene" uid="uid://b43mluws736me" path="res://Scenes/Finish.tscn" id="3_jw32o"]
 [ext_resource type="PackedScene" uid="uid://enka6wakk8k7" path="res://Scenes/Bird.tscn" id="3_rgh2o"]
-[ext_resource type="PackedScene" uid="uid://bbuu201qh0r7j" path="res://Scenes/BirdEnemy.tscn" id="3_v1gob"]
-[ext_resource type="Texture2D" uid="uid://c2u03i4u2pejo" path="res://Textures/background_pixel.png" id="5_v1gob"]
+[ext_resource type="PackedScene" uid="uid://trjbaqv730m" path="res://Scenes/Enemy.tscn" id="3_v1gob"]
+[ext_resource type="Texture2D" uid="uid://c72y401bhxwx0" path="res://Textures/background.png" id="4_pbw6q"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jw32o"]
 
@@ -19,21 +19,22 @@
 
 [node name="Main" type="Node2D" unique_id=1262506493]
 script = ExtResource("1_kln2b")
-pipe_scene = ExtResource("2_pbw6q")
-bird_enemy_scene = ExtResource("3_v1gob")
+tree_scene = ExtResource("2_pbw6q")
+enemy_scene = ExtResource("3_v1gob")
 finish_scene = ExtResource("3_jw32o")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=52140114]
 z_index = -1
 texture_filter = 1
 scale = Vector2(4.2352943, 4.2352953)
-texture = ExtResource("5_v1gob")
+texture = ExtResource("4_pbw6q")
 centered = false
 
 [node name="Bird" parent="." unique_id=267687095 instance=ExtResource("3_rgh2o")]
-position = Vector2(50, 180)
+position = Vector2(50, 175)
+scale = Vector2(0.75, 0.75)
 
-[node name="PipeTimer" type="Timer" parent="." unique_id=1851999820]
+[node name="TreeTimer" type="Timer" parent="." unique_id=1851999820]
 wait_time = 3.0
 
 [node name="Won" type="Control" parent="." unique_id=2144306600]
@@ -103,6 +104,6 @@ theme_override_styles/disabled = SubResource("StyleBoxEmpty_bmxlf")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_4kpch")
 text = "Speel nog eens"
 
-[connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]
+[connection signal="timeout" from="TreeTimer" to="." method="_on_tree_timer_timeout"]
 [connection signal="pressed" from="Won/CenterContainer/VBoxContainer/Button" to="." method="_on_again_button_pressed"]
 [connection signal="pressed" from="Again/CenterContainer/Button" to="." method="_on_again_button_pressed"]
